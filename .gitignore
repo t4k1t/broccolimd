@@ -21,3 +21,4 @@ docs/_build/*
 .direnv
 .venv
 recipes
+release.sh
